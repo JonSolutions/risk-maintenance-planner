@@ -1,0 +1,29 @@
+[
+  {
+    "absolute_difference": 9.094947017729282e-13,
+    "full_policy_match": true,
+    "instance_id": "h37",
+    "objective_oracle": 4847.040029312923,
+    "objective_reference": 4847.040029312924,
+    "policy_hash_match": true,
+    "policy_nodes": 45
+  },
+  {
+    "absolute_difference": 1.8189894035458565e-12,
+    "full_policy_match": true,
+    "instance_id": "h29",
+    "objective_oracle": 5273.138977537047,
+    "objective_reference": 5273.138977537045,
+    "policy_hash_match": true,
+    "policy_nodes": 70
+  },
+  {
+    "absolute_difference": 0.0,
+    "full_policy_match": true,
+    "instance_id": "h53",
+    "objective_oracle": 8098.58982368631,
+    "objective_reference": 8098.58982368631,
+    "policy_hash_match": true,
+    "policy_nodes": 59
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "oracle_runs": [
+    {"reward": 1, "verifier_wall_seconds": 17.79},
+    {"reward": 1, "verifier_wall_seconds": 17.61},
+    {"reward": 1, "verifier_wall_seconds": 17.23}
+  ],
+  "nop_run": {"reward": 0},
+  "reference_public_check": "passed",
+  "largest_observed_verifier_rss_kb": 138020,
+  "hidden_candidate_limits": {
+    "cpu_seconds_per_case": 14,
+    "address_space_bytes": 2147483648,
+    "processes": 32,
+    "file_descriptors": 64,
+    "output_bytes": 16777216
+  },
+  "semantic_variant_rewards": {
+    "expected_value_instead_of_nested_risk": 0,
+    "treat_delayed_lab_as_immediate": 0,
+    "freeze_public_bulletins_against_maintenance": 0
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "instance_id": "public-003",
+    "max_policy_depth": 3,
+    "min_reachable_action_gap": 7.0,
+    "policy_nodes": 26,
+    "root_value": 3470.24013949014
+  },
+  {
+    "instance_id": "h37",
+    "max_policy_depth": 4,
+    "min_reachable_action_gap": 7.999999999999773,
+    "policy_nodes": 45,
+    "root_value": 4847.040029312924
+  },
+  {
+    "instance_id": "h29",
+    "max_policy_depth": 5,
+    "min_reachable_action_gap": 1.0,
+    "policy_nodes": 70,
+    "root_value": 5273.138977537045
+  },
+  {
+    "instance_id": "h53",
+    "max_policy_depth": 4,
+    "min_reachable_action_gap": 8.0,
+    "policy_nodes": 59,
+    "root_value": 8098.58982368631
+  }
+]

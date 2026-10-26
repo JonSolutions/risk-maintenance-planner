@@ -1,0 +1,29 @@
+[
+  {
+    "instance_id": "h37",
+    "optimal": 4847.040029312924,
+    "no_inspection": {"value": 5611.17335077101, "policy_match": false},
+    "expected_value_instead_of_nested_risk": {"value": 4272.229508196721, "policy_match": true},
+    "treat_lab_as_immediate": {"value": 4846.224530058081, "policy_match": false},
+    "perfect_information": {"value": 4212.693989071039, "policy_match": false},
+    "freeze_public_bulletins_against_maintenance": {"value": 4870.103681111536, "policy_match": false}
+  },
+  {
+    "instance_id": "h29",
+    "optimal": 5273.138977537045,
+    "no_inspection": {"value": 5921.212560386475, "policy_match": false},
+    "expected_value_instead_of_nested_risk": {"value": 4554.565217391304, "policy_match": true},
+    "treat_lab_as_immediate": {"value": 5231.118196457328, "policy_match": false},
+    "perfect_information": {"value": 4665.898550724638, "policy_match": false},
+    "freeze_public_bulletins_against_maintenance": {"value": 5250.364739008015, "policy_match": false}
+  },
+  {
+    "instance_id": "h53",
+    "optimal": 8098.58982368631,
+    "no_inspection": {"value": 9199.28825090322, "policy_match": false},
+    "expected_value_instead_of_nested_risk": {"value": 7558.553191489362, "policy_match": false},
+    "treat_lab_as_immediate": {"value": 8098.58982368631, "policy_match": true},
+    "perfect_information": {"value": 7635.453900709221, "policy_match": false},
+    "freeze_public_bulletins_against_maintenance": {"value": 8175.97805479739, "policy_match": false}
+  }
+]
